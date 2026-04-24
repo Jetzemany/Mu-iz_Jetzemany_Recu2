@@ -1,0 +1,13 @@
+package com.UltimoIntento.UltimoIntento;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class UltimoIntentoApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(UltimoIntentoApplication.class, args);
+	}
+
+}
